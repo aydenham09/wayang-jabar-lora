@@ -1,0 +1,456 @@
+metadata:
+  dataset_name: wayang-jabar-lora
+  role: Peran 1 - Dataset & EDA
+  description: Katalog foto studio Wayang Golek berwarna dari koleksi museum berlisensi terbuka (tanpa Google Images).
+  license_policy: Hanya lisensi museum terbuka (CC BY, Open Share, V&A IIIF Open Access, CC BY-SA 3.0). Item 'All rights reserved'
+    ditolak otomatis.
+  total_items: 68
+  generated_at_utc: '2027-01-01T13:43:04Z'
+  counts_by_source:
+    Auckland War Memorial Museum (DigitalNZ Open API): 36
+    Victoria and Albert Museum London (IIIF Open Access): 10
+    Tropenmuseum / Wereldmuseum Amsterdam (Wikimedia Commons): 22
+  counts_by_license:
+    CC BY (Auckland Museum): 26
+    CC BY 4.0 (Auckland Museum): 10
+    V&A IIIF Open Access (Non-Commercial Research): 10
+    CC BY-SA 3.0: 22
+  rejected_closed_license_count: 7
+  rejected_closed_license_examples:
+  - partner: Waikato Museum Te Whare Taonga o Waikato
+    title: Puppet, wayang golek
+    license_raw: All rights reserved | All rights reserved
+    reason: 'rejected: lisensi tertutup (all rights reserved)'
+  - partner: Waikato Museum Te Whare Taonga o Waikato
+    title: Puppet, wayang golek
+    license_raw: All rights reserved | All rights reserved
+    reason: 'rejected: lisensi tertutup (all rights reserved)'
+  - partner: Waikato Museum Te Whare Taonga o Waikato
+    title: Puppet, wayang golek
+    license_raw: All rights reserved | All rights reserved
+    reason: 'rejected: lisensi tertutup (all rights reserved)'
+  - partner: Waikato Museum Te Whare Taonga o Waikato
+    title: Puppet rod, wayang golek
+    license_raw: All rights reserved | All rights reserved
+    reason: 'rejected: lisensi tertutup (all rights reserved)'
+  - partner: Waikato Museum Te Whare Taonga o Waikato
+    title: Puppet rod, wayang golek
+    license_raw: All rights reserved | All rights reserved
+    reason: 'rejected: lisensi tertutup (all rights reserved)'
+  - partner: Auckland War Memorial Museum Tāmaki Paenga Hira
+    title: puppet
+    license_raw: Copyright undetermined - untraced rights owner | Unknown
+    reason: 'rejected: lisensi tertutup (copyright undetermined)'
+  - partner: Auckland War Memorial Museum Tāmaki Paenga Hira
+    title: puppet
+    license_raw: puppet 2004.89.138 | Unknown
+    reason: 'rejected: lisensi tidak terverifikasi terbuka (''puppet 2004.89.138 | Unknown'')'
+items:
+- id: auckland_001
+  title: 'Wayang Golek puppet: Salya (Auckland Museum, DigitalNZ #39142560)'
+  source: Auckland War Memorial Museum (DigitalNZ Open API)
+  license: CC BY (Auckland Museum)
+  url: https://collection-api.aucklandmuseum.com/records/images/medium/247011/ac5ecb72f1c23001644eff5b9a8584a65ceed820.jpg
+  character_hint: Salya
+- id: auckland_002
+  title: 'Wayang Golek puppet: Pancatnyana (Auckland Museum, DigitalNZ #39142236)'
+  source: Auckland War Memorial Museum (DigitalNZ Open API)
+  license: CC BY (Auckland Museum)
+  url: https://collection-api.aucklandmuseum.com/records/images/medium/247022/4405b3df7541a53d38bc183e33fc15725f7b0b7b.jpg
+  character_hint: Pancatnyana
+- id: auckland_003
+  title: 'Wayang Golek puppet: Abimanyu (Auckland Museum, DigitalNZ #39142576)'
+  source: Auckland War Memorial Museum (DigitalNZ Open API)
+  license: CC BY (Auckland Museum)
+  url: https://collection-api.aucklandmuseum.com/records/images/medium/246986/ed9c48caf3178450c2a4c1ac54e95748e18a8d39.jpg
+  character_hint: Abimanyu
+- id: auckland_004
+  title: 'Wayang Golek puppet: Anggada (Auckland Museum, DigitalNZ #39148596)'
+  source: Auckland War Memorial Museum (DigitalNZ Open API)
+  license: CC BY (Auckland Museum)
+  url: https://collection-api.aucklandmuseum.com/records/images/medium/246952/6860853d416f7392353820a9f18a1859165d6f88.jpg
+  character_hint: Anggada
+- id: auckland_005
+  title: 'Wayang Golek puppet: Kangsadewa (Auckland Museum, DigitalNZ #39554244)'
+  source: Auckland War Memorial Museum (DigitalNZ Open API)
+  license: CC BY (Auckland Museum)
+  url: https://collection-api.aucklandmuseum.com/records/images/medium/247034/48f35d43e03871e125b56304adb1a5075d6b07fa.jpg
+  character_hint: Kangsadewa
+- id: auckland_006
+  title: 'Wayang Golek puppet: Sengkuni (Auckland Museum, DigitalNZ #39583412)'
+  source: Auckland War Memorial Museum (DigitalNZ Open API)
+  license: CC BY (Auckland Museum)
+  url: https://collection-api.aucklandmuseum.com/records/images/medium/246971/7dfab8f6319d9f548bccbcb3100e0f2b4e74c97e.jpg
+  character_hint: Sengkuni
+- id: auckland_007
+  title: 'Wayang Golek puppet: Sentanu (Auckland Museum, DigitalNZ #39603500)'
+  source: Auckland War Memorial Museum (DigitalNZ Open API)
+  license: CC BY (Auckland Museum)
+  url: https://collection-api.aucklandmuseum.com/records/images/medium/246998/227461b3cf69f83d742463aa6ff1fe37e9228633.jpg
+  character_hint: Sentanu
+- id: auckland_008
+  title: 'Wayang Golek puppet: Tirtanata (Auckland Museum, DigitalNZ #39148398)'
+  source: Auckland War Memorial Museum (DigitalNZ Open API)
+  license: CC BY (Auckland Museum)
+  url: https://collection-api.aucklandmuseum.com/records/images/medium/246897/9cac8a6fe28d37f8a5be8e437dd0fee7ab3cf219.jpg
+  character_hint: Tirtanata
+- id: auckland_009
+  title: 'Wayang Golek puppet: Gatotkaca (Auckland Museum, DigitalNZ #39554224)'
+  source: Auckland War Memorial Museum (DigitalNZ Open API)
+  license: CC BY (Auckland Museum)
+  url: https://collection-api.aucklandmuseum.com/records/images/medium/246907/d4e68cfbeafec143bf1667bdf20d5965fa215dd5.jpg
+  character_hint: Gatotkaca
+- id: auckland_010
+  title: 'Wayang Golek puppet: Sugali (Auckland Museum, DigitalNZ #39569904)'
+  source: Auckland War Memorial Museum (DigitalNZ Open API)
+  license: CC BY (Auckland Museum)
+  url: https://collection-api.aucklandmuseum.com/records/images/medium/246957/d1736fa324b2a45e9363494f7566d38225823204.jpg
+  character_hint: Sugali
+- id: auckland_011
+  title: 'Wayang Golek puppet: Betara Brama (Auckland Museum, DigitalNZ #39142240)'
+  source: Auckland War Memorial Museum (DigitalNZ Open API)
+  license: CC BY (Auckland Museum)
+  url: https://collection-api.aucklandmuseum.com/records/images/medium/246981/98fbabbd351fa804a59bee76fd72b3591fb81f7a.jpg
+  character_hint: Betara Brama
+- id: auckland_012
+  title: 'Wayang Golek puppet: Tokoh Wayang Golek (putri / perempuan) (Auckland Museum, DigitalNZ #36659301)'
+  source: Auckland War Memorial Museum (DigitalNZ Open API)
+  license: CC BY (Auckland Museum)
+  url: https://collection-api.aucklandmuseum.com/records/images/medium/248587/782c7220c1e513288a2908aedf6e8b19f331fd50.jpg
+  character_hint: Tokoh Wayang Golek (putri / perempuan)
+- id: auckland_013
+  title: 'Wayang Golek puppet: Wibisana (Auckland Museum, DigitalNZ #39148400)'
+  source: Auckland War Memorial Museum (DigitalNZ Open API)
+  license: CC BY (Auckland Museum)
+  url: https://collection-api.aucklandmuseum.com/records/images/medium/246865/ec7fac43e624fca437019253993926f25702c5a4.jpg
+  character_hint: Wibisana
+- id: auckland_014
+  title: 'Wayang Golek puppet: Bima (Auckland Museum, DigitalNZ #39569948)'
+  source: Auckland War Memorial Museum (DigitalNZ Open API)
+  license: CC BY (Auckland Museum)
+  url: https://collection-api.aucklandmuseum.com/records/images/medium/661875/79fba1b906dc9969edc19ead7344883a185a19e9.jpg
+  character_hint: Bima
+- id: auckland_015
+  title: 'Wayang Golek puppet: Pak Haji (Auckland Museum, DigitalNZ #39148354)'
+  source: Auckland War Memorial Museum (DigitalNZ Open API)
+  license: CC BY (Auckland Museum)
+  url: https://collection-api.aucklandmuseum.com/records/images/medium/246927/402bac9d9555f58fa05affa7599c9e83aefe014b.jpg
+  character_hint: Pak Haji
+- id: auckland_016
+  title: 'Wayang Golek puppet: Rahwana (Auckland Museum, DigitalNZ #39148352)'
+  source: Auckland War Memorial Museum (DigitalNZ Open API)
+  license: CC BY (Auckland Museum)
+  url: https://collection-api.aucklandmuseum.com/records/images/medium/246882/fcb1fd6c96b1960bb5353a28244bcecd90a7db7a.jpg
+  character_hint: Rahwana
+- id: auckland_017
+  title: 'Wayang Golek puppet: Indrajid (Auckland Museum, DigitalNZ #39557382)'
+  source: Auckland War Memorial Museum (DigitalNZ Open API)
+  license: CC BY 4.0 (Auckland Museum)
+  url: https://collection-api.aucklandmuseum.com/records/images/medium/248969/0be8bb49f7d4efbe2df9788a60cc5512d21b2bd9.jpg
+  character_hint: Indrajid
+- id: auckland_018
+  title: 'Wayang Golek puppet: Togog (Auckland Museum, DigitalNZ #39575166)'
+  source: Auckland War Memorial Museum (DigitalNZ Open API)
+  license: CC BY (Auckland Museum)
+  url: https://collection-api.aucklandmuseum.com/records/images/medium/246873/31c8f3adfe683f7d65fb80ebd24d67073b038269.jpg
+  character_hint: Togog
+- id: auckland_019
+  title: 'Wayang Golek puppet: Togog (Auckland Museum, DigitalNZ #39575444)'
+  source: Auckland War Memorial Museum (DigitalNZ Open API)
+  license: CC BY 4.0 (Auckland Museum)
+  url: https://collection-api.aucklandmuseum.com/records/images/medium/248974/f3eb79ff6a37cd43fefe6b10b2250ce70f28ebde.jpg
+  character_hint: Togog
+- id: auckland_020
+  title: 'Wayang Golek puppet: Kartamarma (Auckland Museum, DigitalNZ #39142358)'
+  source: Auckland War Memorial Museum (DigitalNZ Open API)
+  license: CC BY (Auckland Museum)
+  url: https://collection-api.aucklandmuseum.com/records/images/medium/246937/c7efecbcfd5b67fe3607a5e693c8ddf8db8f221d.jpg
+  character_hint: Kartamarma
+- id: auckland_021
+  title: 'Wayang Golek puppet: Dursasana (Auckland Museum, DigitalNZ #39148344)'
+  source: Auckland War Memorial Museum (DigitalNZ Open API)
+  license: CC BY 4.0 (Auckland Museum)
+  url: https://collection-api.aucklandmuseum.com/records/images/medium/246855/ae4b5ef9e5c214f385f271bd3af61e383d27fbf3.jpg
+  character_hint: Dursasana
+- id: auckland_022
+  title: 'Wayang Golek puppet: Betara Gana / Ganesha (Auckland Museum, DigitalNZ #39554194)'
+  source: Auckland War Memorial Museum (DigitalNZ Open API)
+  license: CC BY (Auckland Museum)
+  url: https://collection-api.aucklandmuseum.com/records/images/medium/247003/97098fad030b2c346a8063c94fc4ea26a8eaa5f6.jpg
+  character_hint: Betara Gana / Ganesha
+- id: auckland_023
+  title: 'Wayang Golek puppet: Aswatama (Auckland Museum, DigitalNZ #39603922)'
+  source: Auckland War Memorial Museum (DigitalNZ Open API)
+  license: CC BY 4.0 (Auckland Museum)
+  url: https://collection-api.aucklandmuseum.com/records/images/medium/246932/b318f0c1fe2f8e05fbfa783be5b903473782e29f.jpg
+  character_hint: Aswatama
+- id: auckland_024
+  title: 'Wayang Golek puppet: Anila (Auckland Museum, DigitalNZ #39142178)'
+  source: Auckland War Memorial Museum (DigitalNZ Open API)
+  license: CC BY 4.0 (Auckland Museum)
+  url: https://collection-api.aucklandmuseum.com/records/images/medium/246829/378efb117ffbf93caa08831fa3f86ff87000a629.jpg
+  character_hint: Anila
+- id: auckland_025
+  title: 'Wayang Golek puppet: Shinta (Auckland Museum, DigitalNZ #39148342)'
+  source: Auckland War Memorial Museum (DigitalNZ Open API)
+  license: CC BY (Auckland Museum)
+  url: https://collection-api.aucklandmuseum.com/records/images/medium/246835/8b1b93127bd8dcb1e47a4712f9d4b5edcf7ab783.jpg
+  character_hint: Shinta
+- id: auckland_026
+  title: 'Wayang Golek puppet: Jagal Abilawa (Auckland Museum, DigitalNZ #39142176)'
+  source: Auckland War Memorial Museum (DigitalNZ Open API)
+  license: CC BY 4.0 (Auckland Museum)
+  url: https://collection-api.aucklandmuseum.com/records/images/medium/246922/5f86ae935ac2261b93993aafe9acb6a8c49c1aa2.jpg
+  character_hint: Jagal Abilawa
+- id: auckland_027
+  title: 'Wayang Golek puppet: Gandamana (Auckland Museum, DigitalNZ #39554116)'
+  source: Auckland War Memorial Museum (DigitalNZ Open API)
+  license: CC BY (Auckland Museum)
+  url: https://collection-api.aucklandmuseum.com/records/images/medium/246942/91b0f1eafafb9179f69109f00f779b0c5c5a6c22.jpg
+  character_hint: Gandamana
+- id: auckland_028
+  title: 'Wayang Golek puppet: Betara Sambu (Auckland Museum, DigitalNZ #39575174)'
+  source: Auckland War Memorial Museum (DigitalNZ Open API)
+  license: CC BY (Auckland Museum)
+  url: https://collection-api.aucklandmuseum.com/records/images/medium/246976/cb25fabd9d18a308c3af71414ef73e551755d85f.jpg
+  character_hint: Betara Sambu
+- id: auckland_029
+  title: 'Wayang Golek puppet: Aswatama (Auckland Museum, DigitalNZ #39142180)'
+  source: Auckland War Memorial Museum (DigitalNZ Open API)
+  license: CC BY 4.0 (Auckland Museum)
+  url: https://collection-api.aucklandmuseum.com/records/images/medium/247028/c7bbf463cf472942ab162930c3380be726286517.jpg
+  character_hint: Aswatama
+- id: auckland_030
+  title: 'Wayang Golek puppet: Sarpa Kenaka (Auckland Museum, DigitalNZ #39148338)'
+  source: Auckland War Memorial Museum (DigitalNZ Open API)
+  license: CC BY 4.0 (Auckland Museum)
+  url: https://collection-api.aucklandmuseum.com/records/images/medium/661865/88974c346e64d28f819374f45d24235e5c9e819f.jpg
+  character_hint: Sarpa Kenaka
+- id: auckland_031
+  title: 'Wayang Golek puppet: Antareja (Auckland Museum, DigitalNZ #39554132)'
+  source: Auckland War Memorial Museum (DigitalNZ Open API)
+  license: CC BY (Auckland Museum)
+  url: https://collection-api.aucklandmuseum.com/records/images/medium/246902/6d0d418a6f5d13ba91b9bebfd146087d7118b736.jpg
+  character_hint: Antareja
+- id: auckland_032
+  title: 'Wayang Golek puppet: Mbelung (Auckland Museum, DigitalNZ #39142506)'
+  source: Auckland War Memorial Museum (DigitalNZ Open API)
+  license: CC BY 4.0 (Auckland Museum)
+  url: https://collection-api.aucklandmuseum.com/records/images/medium/246887/b13d6afa1f99ae4d2f0aa35be38bdafbc4ace66c.jpg
+  character_hint: Mbelung
+- id: auckland_033
+  title: 'Wayang Golek puppet: Pregiwa (Auckland Museum, DigitalNZ #39554192)'
+  source: Auckland War Memorial Museum (DigitalNZ Open API)
+  license: CC BY 4.0 (Auckland Museum)
+  url: https://collection-api.aucklandmuseum.com/records/images/medium/246840/d39daa0c9f257470fded8f18da1bd7793e015cb8.jpg
+  character_hint: Pregiwa
+- id: auckland_034
+  title: 'Wayang Golek puppet: Durga (Auckland Museum, DigitalNZ #39142202)'
+  source: Auckland War Memorial Museum (DigitalNZ Open API)
+  license: CC BY (Auckland Museum)
+  url: https://collection-api.aucklandmuseum.com/records/images/medium/246814/5ccc7588596d7c4a3443595dd034398407209d28.jpg
+  character_hint: Durga
+- id: auckland_035
+  title: 'Wayang Golek puppet: Darma Puntadewa (Auckland Museum, DigitalNZ #39553082)'
+  source: Auckland War Memorial Museum (DigitalNZ Open API)
+  license: CC BY (Auckland Museum)
+  url: https://collection-api.aucklandmuseum.com/records/images/medium/246850/1f6edfa84b0cd7c4f6fca08c0ad50fa3d4aaccce.jpg
+  character_hint: Darma Puntadewa
+- id: auckland_036
+  title: 'Wayang Golek puppet: Indrajid (Auckland Museum, DigitalNZ #39583422)'
+  source: Auckland War Memorial Museum (DigitalNZ Open API)
+  license: CC BY (Auckland Museum)
+  url: https://collection-api.aucklandmuseum.com/records/images/medium/246819/ec24b08029d8034e57692531be05b4b8770c4649.jpg
+  character_hint: Indrajid
+- id: va_001
+  title: Wayang Golek puppet, wood, cotton batik, paint, Java, Indonesia, 1800–1900 (V&A O454331)
+  source: Victoria and Albert Museum London (IIIF Open Access)
+  license: V&A IIIF Open Access (Non-Commercial Research)
+  url: https://framemark.vam.ac.uk/collections/2011ER1169/full/!1024,1024/0/default.jpg
+  character_hint: Tokoh Wayang Golek (anonim)
+- id: va_002
+  title: Javanese rod puppet, 19th century (V&A O1244064)
+  source: Victoria and Albert Museum London (IIIF Open Access)
+  license: V&A IIIF Open Access (Non-Commercial Research)
+  url: https://framemark.vam.ac.uk/collections/2019LX3125/full/!1024,1024/0/default.jpg
+  character_hint: Tokoh Wayang Golek (berwajah putih / halus)
+- id: va_003
+  title: Javanese rod puppet, 19th century. (V&A O1244049)
+  source: Victoria and Albert Museum London (IIIF Open Access)
+  license: V&A IIIF Open Access (Non-Commercial Research)
+  url: https://framemark.vam.ac.uk/collections/2019LX3104/full/!1024,1024/0/default.jpg
+  character_hint: Tokoh Wayang Golek (berwajah putih / halus)
+- id: va_004
+  title: Javanese rod puppet, 19th century (V&A O1244060)
+  source: Victoria and Albert Museum London (IIIF Open Access)
+  license: V&A IIIF Open Access (Non-Commercial Research)
+  url: https://framemark.vam.ac.uk/collections/2019LX3106/full/!1024,1024/0/default.jpg
+  character_hint: Tokoh Wayang Golek (berwajah merah / gagah)
+- id: va_005
+  title: Javanese rod puppet possibly representing Ghatotkacha, 19th century (V&A O1244066)
+  source: Victoria and Albert Museum London (IIIF Open Access)
+  license: V&A IIIF Open Access (Non-Commercial Research)
+  url: https://framemark.vam.ac.uk/collections/2019LX3127/full/!1024,1024/0/default.jpg
+  character_hint: Gatotkaca
+- id: va_006
+  title: Javanese rod puppet representing Arjuna, 19th century (V&A O1244076)
+  source: Victoria and Albert Museum London (IIIF Open Access)
+  license: V&A IIIF Open Access (Non-Commercial Research)
+  url: https://framemark.vam.ac.uk/collections/2019LX3128/full/!1024,1024/0/default.jpg
+  character_hint: Arjuna
+- id: va_007
+  title: Javanese rod puppet possibly representing Bhima, 19th century (V&A O1244055)
+  source: Victoria and Albert Museum London (IIIF Open Access)
+  license: V&A IIIF Open Access (Non-Commercial Research)
+  url: https://framemark.vam.ac.uk/collections/2019LX3105/full/!1024,1024/0/default.jpg
+  character_hint: Bima
+- id: va_008
+  title: Javanese rod puppet, possibly the monkey-god Hamunan.19th century (V&A O1244042)
+  source: Victoria and Albert Museum London (IIIF Open Access)
+  license: V&A IIIF Open Access (Non-Commercial Research)
+  url: https://framemark.vam.ac.uk/collections/2019LX3103/full/!1024,1024/0/default.jpg
+  character_hint: Hanoman
+- id: va_009
+  title: Javanese rod puppet possibly representing Bhima, 19th century (V&A O1244025)
+  source: Victoria and Albert Museum London (IIIF Open Access)
+  license: V&A IIIF Open Access (Non-Commercial Research)
+  url: https://framemark.vam.ac.uk/collections/2011FD2328/full/!1024,1024/0/default.jpg
+  character_hint: Bima
+- id: va_010
+  title: Javanese rod puppet representing Suyodhana (Duryodhana). Javanese, 19th century (V&A O1244045)
+  source: Victoria and Albert Museum London (IIIF Open Access)
+  license: V&A IIIF Open Access (Non-Commercial Research)
+  url: https://framemark.vam.ac.uk/collections/2011FD2332/full/!1024,1024/0/default.jpg
+  character_hint: Duryodhana (Suyodhana)
+- id: tropenmuseum_001
+  title: COLLECTIE TROPENMUSEUM Houten wajangpop voorstellend Sabda Palon of Cepot TMnr 8-82
+  source: Tropenmuseum / Wereldmuseum Amsterdam (Wikimedia Commons)
+  license: CC BY-SA 3.0
+  url: https://upload.wikimedia.org/wikipedia/commons/b/b8/COLLECTIE_TROPENMUSEUM_Houten_wajangpop_voorstellend_Sabda_Palon_of_Cepot_TMnr_8-82.jpg
+  character_hint: Cepot (Astrajingga / Sabda Palon)
+- id: tropenmuseum_002
+  title: COLLECTIE TROPENMUSEUM Houten wajangpop voorstellend Semar TMnr 8-73
+  source: Tropenmuseum / Wereldmuseum Amsterdam (Wikimedia Commons)
+  license: CC BY-SA 3.0
+  url: https://upload.wikimedia.org/wikipedia/commons/c/cd/COLLECTIE_TROPENMUSEUM_Houten_wajangpop_voorstellend_Semar_TMnr_8-73.jpg
+  character_hint: Semar
+- id: tropenmuseum_003
+  title: COLLECTIE TROPENMUSEUM Houten wajangpop voorstellende Nala Gareng TMnr 8-76
+  source: Tropenmuseum / Wereldmuseum Amsterdam (Wikimedia Commons)
+  license: CC BY-SA 3.0
+  url: https://upload.wikimedia.org/wikipedia/commons/3/36/COLLECTIE_TROPENMUSEUM_Houten_wajangpop_voorstellende_Nala_Gareng_TMnr_8-76.jpg
+  character_hint: Gareng (Nala Gareng)
+- id: tropenmuseum_004
+  title: COLLECTIE TROPENMUSEUM Houten wajang golek pop voorstellende Petruk TMnr 8-210
+  source: Tropenmuseum / Wereldmuseum Amsterdam (Wikimedia Commons)
+  license: CC BY-SA 3.0
+  url: https://upload.wikimedia.org/wikipedia/commons/d/d2/COLLECTIE_TROPENMUSEUM_Houten_wajang_golek_pop_voorstellende_Petruk_TMnr_8-210.jpg
+  character_hint: Petruk
+- id: tropenmuseum_005
+  title: COLLECTIE TROPENMUSEUM Houten wajangpop voorstellende Cantrik of Bagong TMnr 8-116
+  source: Tropenmuseum / Wereldmuseum Amsterdam (Wikimedia Commons)
+  license: CC BY-SA 3.0
+  url: https://upload.wikimedia.org/wikipedia/commons/5/5b/COLLECTIE_TROPENMUSEUM_Houten_wajangpop_voorstellende_Cantrik_of_Bagong_TMnr_8-116.jpg
+  character_hint: Bagong (Cantrik)
+- id: tropenmuseum_006
+  title: COLLECTIE TROPENMUSEUM Houten wajangpop voorstellende Gatot Kaca TMnr 4283-3
+  source: Tropenmuseum / Wereldmuseum Amsterdam (Wikimedia Commons)
+  license: CC BY-SA 3.0
+  url: https://upload.wikimedia.org/wikipedia/commons/6/68/COLLECTIE_TROPENMUSEUM_Houten_wajangpop_voorstellende_Gatot_Kaca_TMnr_4283-3.jpg
+  character_hint: Gatotkaca
+- id: tropenmuseum_007
+  title: COLLECTIE TROPENMUSEUM Houten wajang golek pop mogelijk Arjuna TMnr 8-192
+  source: Tropenmuseum / Wereldmuseum Amsterdam (Wikimedia Commons)
+  license: CC BY-SA 3.0
+  url: https://upload.wikimedia.org/wikipedia/commons/0/0c/COLLECTIE_TROPENMUSEUM_Houten_wajang_golek_pop_mogelijk_Arjuna_TMnr_8-192.jpg
+  character_hint: Arjuna
+- id: tropenmuseum_008
+  title: COLLECTIE TROPENMUSEUM Houten wajangpop voorstellende Arjuna Sasra Bahu TMnr 4283-59
+  source: Tropenmuseum / Wereldmuseum Amsterdam (Wikimedia Commons)
+  license: CC BY-SA 3.0
+  url: https://upload.wikimedia.org/wikipedia/commons/a/ac/COLLECTIE_TROPENMUSEUM_Houten_wajangpop_voorstellende_Arjuna_Sasra_Bahu_TMnr_4283-59.jpg
+  character_hint: Arjuna Sasra Bahu
+- id: tropenmuseum_009
+  title: COLLECTIE TROPENMUSEUM Houten wajang golek pop voorstellende Bima TMnr 8-195
+  source: Tropenmuseum / Wereldmuseum Amsterdam (Wikimedia Commons)
+  license: CC BY-SA 3.0
+  url: https://upload.wikimedia.org/wikipedia/commons/8/82/COLLECTIE_TROPENMUSEUM_Houten_wajang_golek_pop_voorstellende_Bima_TMnr_8-195.jpg
+  character_hint: Bima
+- id: tropenmuseum_010
+  title: COLLECTIE TROPENMUSEUM Houten wajangpop voorstellende Abimanyu TMnr 4283-86
+  source: Tropenmuseum / Wereldmuseum Amsterdam (Wikimedia Commons)
+  license: CC BY-SA 3.0
+  url: https://upload.wikimedia.org/wikipedia/commons/a/a6/COLLECTIE_TROPENMUSEUM_Houten_wajangpop_voorstellende_Abimanyu_TMnr_4283-86.jpg
+  character_hint: Abimanyu
+- id: tropenmuseum_011
+  title: COLLECTIE TROPENMUSEUM Houten wajangpop voorstellende Angkawijaya of Abimanyu TMnr 8-72
+  source: Tropenmuseum / Wereldmuseum Amsterdam (Wikimedia Commons)
+  license: CC BY-SA 3.0
+  url: https://upload.wikimedia.org/wikipedia/commons/b/b6/COLLECTIE_TROPENMUSEUM_Houten_wajangpop_voorstellende_Angkawijaya_of_Abimanyu_TMnr_8-72.jpg
+  character_hint: Angkawijaya / Abimanyu
+- id: tropenmuseum_012
+  title: COLLECTIE TROPENMUSEUM Houten wajangpop voorstellende Bima of Jaga Senna TMnr 8-65
+  source: Tropenmuseum / Wereldmuseum Amsterdam (Wikimedia Commons)
+  license: CC BY-SA 3.0
+  url: https://upload.wikimedia.org/wikipedia/commons/b/b5/COLLECTIE_TROPENMUSEUM_Houten_wajangpop_voorstellende_Bima_of_Jaga_Senna_TMnr_8-65.jpg
+  character_hint: Bima / Jaga Senna
+- id: tropenmuseum_013
+  title: COLLECTIE TROPENMUSEUM Houten wajang golek pop voorstellende Kresna TMnr 8-219
+  source: Tropenmuseum / Wereldmuseum Amsterdam (Wikimedia Commons)
+  license: CC BY-SA 3.0
+  url: https://upload.wikimedia.org/wikipedia/commons/8/89/COLLECTIE_TROPENMUSEUM_Houten_wajang_golek_pop_voorstellende_Kresna_TMnr_8-219.jpg
+  character_hint: Kresna
+- id: tropenmuseum_014
+  title: COLLECTIE TROPENMUSEUM Houten wajang golek pop voorstellende Banowati of Srikandi TMnr 8-186
+  source: Tropenmuseum / Wereldmuseum Amsterdam (Wikimedia Commons)
+  license: CC BY-SA 3.0
+  url: https://upload.wikimedia.org/wikipedia/commons/8/8b/COLLECTIE_TROPENMUSEUM_Houten_wajang_golek_pop_voorstellende_Banowati_of_Srikandi_TMnr_8-186.jpg
+  character_hint: Banowati / Srikandi
+- id: tropenmuseum_015
+  title: COLLECTIE TROPENMUSEUM Houten wajangpop voorstellende Dewi Srikandi TMnr 8-78
+  source: Tropenmuseum / Wereldmuseum Amsterdam (Wikimedia Commons)
+  license: CC BY-SA 3.0
+  url: https://upload.wikimedia.org/wikipedia/commons/7/70/COLLECTIE_TROPENMUSEUM_Houten_wajangpop_voorstellende_Dewi_Srikandi_TMnr_8-78.jpg
+  character_hint: Dewi Srikandi
+- id: tropenmuseum_016
+  title: COLLECTIE TROPENMUSEUM Houten wajangpop voorstellende prinses Srikandi TMnr 4283-14
+  source: Tropenmuseum / Wereldmuseum Amsterdam (Wikimedia Commons)
+  license: CC BY-SA 3.0
+  url: https://upload.wikimedia.org/wikipedia/commons/9/9c/COLLECTIE_TROPENMUSEUM_Houten_wajangpop_voorstellende_prinses_Srikandi_TMnr_4283-14.jpg
+  character_hint: Srikandi
+- id: tropenmuseum_017
+  title: COLLECTIE TROPENMUSEUM Houten wajangpop voorstellende Dewi Drupadi TMnr 8-79
+  source: Tropenmuseum / Wereldmuseum Amsterdam (Wikimedia Commons)
+  license: CC BY-SA 3.0
+  url: https://upload.wikimedia.org/wikipedia/commons/4/4e/COLLECTIE_TROPENMUSEUM_Houten_wajangpop_voorstellende_Dewi_Drupadi_TMnr_8-79.jpg
+  character_hint: Dewi Drupadi
+- id: tropenmuseum_018
+  title: COLLECTIE TROPENMUSEUM Houten wajangpop voorstellende prinses Sinta TMnr 4283-15
+  source: Tropenmuseum / Wereldmuseum Amsterdam (Wikimedia Commons)
+  license: CC BY-SA 3.0
+  url: https://upload.wikimedia.org/wikipedia/commons/5/56/COLLECTIE_TROPENMUSEUM_Houten_wajangpop_voorstellende_prinses_Sinta_TMnr_4283-15.jpg
+  character_hint: Shinta
+- id: tropenmuseum_019
+  title: COLLECTIE TROPENMUSEUM Houten wajangpop voorstellende Subadra TMnr 4283-49
+  source: Tropenmuseum / Wereldmuseum Amsterdam (Wikimedia Commons)
+  license: CC BY-SA 3.0
+  url: https://upload.wikimedia.org/wikipedia/commons/2/29/COLLECTIE_TROPENMUSEUM_Houten_wajangpop_voorstellende_Subadra_TMnr_4283-49.jpg
+  character_hint: Subadra
+- id: tropenmuseum_020
+  title: COLLECTIE TROPENMUSEUM Houten wajangpop voorstellende de apengeneraal Hanoman TMnr 4283-23
+  source: Tropenmuseum / Wereldmuseum Amsterdam (Wikimedia Commons)
+  license: CC BY-SA 3.0
+  url: https://upload.wikimedia.org/wikipedia/commons/2/2b/COLLECTIE_TROPENMUSEUM_Houten_wajangpop_voorstellende_de_apengeneraal_Hanoman_TMnr_4283-23.jpg
+  character_hint: Hanoman
+- id: tropenmuseum_021
+  title: COLLECTIE TROPENMUSEUM Houten wajangpop voorstellende Prabu Dasamuka TMnr 8-111
+  source: Tropenmuseum / Wereldmuseum Amsterdam (Wikimedia Commons)
+  license: CC BY-SA 3.0
+  url: https://upload.wikimedia.org/wikipedia/commons/e/eb/COLLECTIE_TROPENMUSEUM_Houten_wajangpop_voorstellende_Prabu_Dasamuka_TMnr_8-111.jpg
+  character_hint: Prabu Dasamuka
+- id: tropenmuseum_022
+  title: COLLECTIE TROPENMUSEUM Houten wajangpop voorstellende de reus Kumbakarna TMnr 4283-8
+  source: Tropenmuseum / Wereldmuseum Amsterdam (Wikimedia Commons)
+  license: CC BY-SA 3.0
+  url: https://upload.wikimedia.org/wikipedia/commons/3/35/COLLECTIE_TROPENMUSEUM_Houten_wajangpop_voorstellende_de_reus_Kumbakarna_TMnr_4283-8.jpg
+  character_hint: Kumbakarna

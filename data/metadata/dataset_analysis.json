@@ -1,0 +1,179 @@
+{
+  "dataset_name": "wayang-jabar-lora",
+  "role": "Peran 1 - Dataset, Preprocessing & EDA",
+  "generated_at_utc": "2027-01-01T14:00:24Z",
+  "preprocessing_config": {
+    "trigger_token": "wynggolek_sunda",
+    "target_resolution": 512,
+    "output_format": "png",
+    "resize_strategy": "aspect_ratio_preserving_background_padding_lanczos_no_crop",
+    "min_chroma_p90": 10.0,
+    "min_side": 180,
+    "min_long_side": 360,
+    "near_dup_mae_threshold": 4.5
+  },
+  "counts": {
+    "catalog_total": 68,
+    "processed_total": 61,
+    "excluded_manual": 7,
+    "rejected_corrupt": 0,
+    "rejected_missing": 0,
+    "rejected_too_small": 0,
+    "rejected_grayscale": 0,
+    "rejected_duplicate": 0,
+    "rejected_closed_license_preprocessing": 0,
+    "rejected_closed_license_sourcing": 7,
+    "padding_applied_count": 41,
+    "caption_override_count": 4,
+    "unique_processed_sha256": 61
+  },
+  "distributions": {
+    "by_source": {
+      "Auckland War Memorial Museum (DigitalNZ Open API)": 30,
+      "Victoria and Albert Museum London (IIIF Open Access)": 9,
+      "Tropenmuseum / Wereldmuseum Amsterdam (Wikimedia Commons)": 22
+    },
+    "by_license": {
+      "CC BY (Auckland Museum)": 22,
+      "CC BY 4.0 (Auckland Museum)": 8,
+      "V&A IIIF Open Access (Non-Commercial Research)": 9,
+      "CC BY-SA 3.0": 22
+    },
+    "by_archetype": {
+      "Ksatria / Pandawa": 26,
+      "Wanara (Kera)": 4,
+      "Raksasa / Antagonis": 13,
+      "Dewa / Resi": 2,
+      "Putri / Dewi": 10,
+      "Tokoh Wayang Golek Umum": 1,
+      "Punakawan": 5
+    }
+  },
+  "raw_image_stats": {
+    "width_px": {
+      "min": 255.0,
+      "median": 445.0,
+      "mean": 508.52,
+      "max": 800.0
+    },
+    "height_px": {
+      "min": 400.0,
+      "median": 758.0,
+      "mean": 635.64,
+      "max": 1024.0
+    },
+    "aspect_ratio": {
+      "min": 0.43,
+      "median": 0.67,
+      "mean": 0.78,
+      "max": 1.06
+    },
+    "chroma_p90": {
+      "min": 22.0,
+      "median": 59.0,
+      "mean": 59.54,
+      "max": 146.0
+    },
+    "chroma_mean": {
+      "min": 4.9,
+      "median": 14.81,
+      "mean": 14.81,
+      "max": 30.07
+    },
+    "border_brightness": {
+      "min": 198.51,
+      "median": 217.49,
+      "mean": 226.97,
+      "max": 253.25
+    },
+    "file_size_kb": {
+      "min": 22.18,
+      "median": 63.11,
+      "mean": 61.67,
+      "max": 123.02
+    }
+  },
+  "processed_image_stats": {
+    "resolution": "512x512",
+    "all_exact_target_size": true,
+    "chroma_p90": {
+      "min": 15.0,
+      "median": 44.0,
+      "mean": 45.59,
+      "max": 94.0
+    },
+    "file_size_kb": {
+      "min": 104.4,
+      "median": 139.16,
+      "mean": 140.1,
+      "max": 187.14
+    },
+    "total_disk_mb": 8.35
+  },
+  "caption_stats": {
+    "total_captions": 61,
+    "trigger_token": "wynggolek_sunda",
+    "trigger_token_coverage": 1.0,
+    "word_count": {
+      "min": 30.0,
+      "median": 35.0,
+      "mean": 34.69,
+      "max": 41.0
+    },
+    "unique_character_hints": 49
+  },
+  "artifacts": {
+    "catalog_yaml": "data/metadata/dataset_sources.yaml",
+    "caption_overrides_yaml": "data/metadata/caption_overrides.yaml",
+    "processed_dir": "data/processed",
+    "metadata_jsonl": "data/processed/metadata.jsonl",
+    "analysis_json": "data/metadata/dataset_analysis.json",
+    "eda_plot": "outputs/plots/dataset_eda.png",
+    "preview_grid": "outputs/plots/dataset_preview_grid.png"
+  },
+  "excluded_manual_items": [
+    {
+      "id": "auckland_015",
+      "character_hint": "Pak Haji",
+      "source": "Auckland War Memorial Museum (DigitalNZ Open API)",
+      "reason": "Kostum kemeja modern berkancing dan peci (Pak Haji); kurang mewakili gaya klasik Wayang Golek Sunda."
+    },
+    {
+      "id": "auckland_018",
+      "character_hint": "Togog",
+      "source": "Auckland War Memorial Museum (DigitalNZ Open API)",
+      "reason": "Ketajaman paling rendah di dataset (agak lunak/buram, Laplacian var=92.3) dan kostum rompi polos tanpa ornamen tradisional."
+    },
+    {
+      "id": "auckland_019",
+      "character_hint": "Togog",
+      "source": "Auckland War Memorial Museum (DigitalNZ Open API)",
+      "reason": "Ketajaman rendah (Laplacian var=94.4) serta kostum kemeja safari hijau dan peci merah modern."
+    },
+    {
+      "id": "auckland_022",
+      "character_hint": "Betara Gana / Ganesha",
+      "source": "Auckland War Memorial Museum (DigitalNZ Open API)",
+      "reason": "Close-up kepala gajah (Ganesha) berbalut kain polos krem tanpa struktur tubuh/batik utuh dan ketajaman lebih rendah."
+    },
+    {
+      "id": "auckland_032",
+      "character_hint": "Mbelung",
+      "source": "Auckland War Memorial Museum (DigitalNZ Open API)",
+      "reason": "Kostum kebaya motif bunga modern; kurang konsisten dengan estetika Wayang Golek Purwa Sunda."
+    },
+    {
+      "id": "auckland_034",
+      "character_hint": "Durga",
+      "source": "Auckland War Memorial Museum (DigitalNZ Open API)",
+      "reason": "Close-up torso polos tanpa kace/batik utuh; kurang cocok untuk aset karakter game RPG bergaya Wayang Golek Sunda."
+    },
+    {
+      "id": "va_004",
+      "character_hint": "Tokoh Wayang Golek (berwajah merah / gagah)",
+      "source": "Victoria and Albert Museum London (IIIF Open Access)",
+      "reason": "Kostum kain kotak-kotak polos dan rambut berbulu kasar; jauh dari gaya ukiran klasik dan batik Wayang Golek Sunda."
+    }
+  ],
+  "rejected_items": []
+}
