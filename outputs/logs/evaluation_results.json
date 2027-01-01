@@ -1,0 +1,143 @@
+{
+  "lora_path": "outputs/lora_weights/wayang_golek_r16",
+  "lora_scale": 0.85,
+  "steps": 30,
+  "guidance_scale": 7.5,
+  "reference_dataset_count": 61,
+  "avg_base_style_similarity": 71.9,
+  "avg_lora_style_similarity": 87.18,
+  "avg_style_gain": 15.28,
+  "avg_base_clip_text_score": 28.49,
+  "avg_lora_clip_text_score": 30.38,
+  "avg_text_gain": 1.88,
+  "avg_base_latency_sec": 11.89,
+  "avg_lora_latency_sec": 12.21,
+  "per_prompt": [
+    {
+      "id": "01_arjuna_archer",
+      "short_name": "Pangeran Archer\n(RPG Hero)",
+      "prompt": "wynggolek_sunda, single character, solo, centered full body game character asset of a heroic Sundanese prince warrior, traditional West Java Wayang Golek carved painted wooden puppet style, gilded makuta crown, ornate batik battle attire, stylized RPG character design, clean studio background",
+      "eval_text": "a single traditional Sundanese Wayang Golek carved wooden puppet warrior hero wearing a golden crown and batik attire, RPG game character asset",
+      "seed": 2021,
+      "base_image_path": "outputs/comparisons/01_arjuna_archer_before_base.png",
+      "lora_image_path": "outputs/comparisons/01_arjuna_archer_after_lora.png",
+      "base_latency_sec": 12.25,
+      "lora_latency_sec": 12.43,
+      "base_vram_mb": 2681.5,
+      "lora_vram_mb": 2681.5,
+      "base_metrics": {
+        "clip_text_score": 33.22,
+        "wayang_style_similarity": 67.47
+      },
+      "lora_metrics": {
+        "clip_text_score": 26.41,
+        "wayang_style_similarity": 88.15
+      }
+    },
+    {
+      "id": "02_cepot_rogue",
+      "short_name": "Cepot Rogue\n(Punakawan)",
+      "prompt": "wynggolek_sunda, single character, solo, centered full body game character asset of a mischievous red-faced Cepot comic rogue, traditional West Java Sundanese Wayang Golek carved painted wooden puppet style, black headband, expressive folk smile, colorful batik vest, RPG character design, clean studio background",
+      "eval_text": "a single mischievous red-faced Sundanese Wayang Golek carved wooden puppet rogue wearing a black headband and batik vest, stylized game character",
+      "seed": 2032,
+      "base_image_path": "outputs/comparisons/02_cepot_rogue_before_base.png",
+      "lora_image_path": "outputs/comparisons/02_cepot_rogue_after_lora.png",
+      "base_latency_sec": 11.83,
+      "lora_latency_sec": 12.35,
+      "base_vram_mb": 2681.5,
+      "lora_vram_mb": 2681.5,
+      "base_metrics": {
+        "clip_text_score": 30.67,
+        "wayang_style_similarity": 82.2
+      },
+      "lora_metrics": {
+        "clip_text_score": 32.6,
+        "wayang_style_similarity": 90.76
+      }
+    },
+    {
+      "id": "03_rahwana_boss",
+      "short_name": "Rahwana Boss\n(Demon King)",
+      "prompt": "wynggolek_sunda, single character, solo, centered full body game character asset of a fierce red-faced demon king boss with fangs, towering ornate gilded Sundanese crown, traditional West Java Wayang Golek carved wooden puppet style, royal red velvet and gold-beaded batik armor, RPG boss concept art, clean studio background",
+      "eval_text": "a fierce red-faced demon king Wayang Golek wooden puppet boss wearing a towering golden crown and royal batik armor, RPG character",
+      "seed": 2023,
+      "base_image_path": "outputs/comparisons/03_rahwana_boss_before_base.png",
+      "lora_image_path": "outputs/comparisons/03_rahwana_boss_after_lora.png",
+      "base_latency_sec": 12.07,
+      "lora_latency_sec": 12.05,
+      "base_vram_mb": 2681.5,
+      "lora_vram_mb": 2681.5,
+      "base_metrics": {
+        "clip_text_score": 29.97,
+        "wayang_style_similarity": 75.9
+      },
+      "lora_metrics": {
+        "clip_text_score": 31.82,
+        "wayang_style_similarity": 89.46
+      }
+    },
+    {
+      "id": "04_sinta_mage",
+      "short_name": "Putri Sinta\n(Mystic Mage)",
+      "prompt": "wynggolek_sunda, single character, solo, centered full body game character asset of a noble Sundanese princess mage, serene white painted carved wooden face, intricate gold siger headdress, traditional West Java Wayang Golek puppet style, dark embroidered velvet kebaya and batik skirt, RPG character design, clean studio background",
+      "eval_text": "a single noble Sundanese Wayang Golek wooden puppet princess wearing a golden siger headdress, embroidered kebaya, and batik skirt",
+      "seed": 2024,
+      "base_image_path": "outputs/comparisons/04_sinta_mage_before_base.png",
+      "lora_image_path": "outputs/comparisons/04_sinta_mage_after_lora.png",
+      "base_latency_sec": 11.73,
+      "lora_latency_sec": 12.03,
+      "base_vram_mb": 2681.5,
+      "lora_vram_mb": 2681.5,
+      "base_metrics": {
+        "clip_text_score": 27.42,
+        "wayang_style_similarity": 71.55
+      },
+      "lora_metrics": {
+        "clip_text_score": 32.01,
+        "wayang_style_similarity": 87.04
+      }
+    },
+    {
+      "id": "05_hanoman_guardian",
+      "short_name": "Hanoman\n(Beast Guardian)",
+      "prompt": "wynggolek_sunda, single character, solo, centered full body game character asset of a heroic white ape guardian warrior, traditional West Java Sundanese Wayang Golek carved painted wooden puppet style, ornate gilded headband, traditional batik warrior sarong, RPG guardian character concept art, clean studio background",
+      "eval_text": "a single white ape guardian Wayang Golek carved wooden puppet warrior wearing gold ornaments and batik cloth, RPG character",
+      "seed": 2025,
+      "base_image_path": "outputs/comparisons/05_hanoman_guardian_before_base.png",
+      "lora_image_path": "outputs/comparisons/05_hanoman_guardian_after_lora.png",
+      "base_latency_sec": 11.69,
+      "lora_latency_sec": 12.19,
+      "base_vram_mb": 2681.5,
+      "lora_vram_mb": 2681.5,
+      "base_metrics": {
+        "clip_text_score": 22.67,
+        "wayang_style_similarity": 66.19
+      },
+      "lora_metrics": {
+        "clip_text_score": 28.78,
+        "wayang_style_similarity": 84.69
+      }
+    },
+    {
+      "id": "06_cyber_knight",
+      "short_name": "Cyber Sunda\n(OOD Hero)",
+      "prompt": "wynggolek_sunda, single character, solo, centered full body game character asset of a futuristic armored sci-fi knight with glowing cyan energy trim, traditional West Java Sundanese Wayang Golek carved wooden puppet style, gilded makuta crown, stylized dark batik armor cape, RPG fantasy character concept art, clean studio background",
+      "eval_text": "a stylized futuristic armored knight in traditional Sundanese Wayang Golek carved wooden puppet style with a golden crown and batik armor",
+      "seed": 2026,
+      "base_image_path": "outputs/comparisons/06_cyber_knight_before_base.png",
+      "lora_image_path": "outputs/comparisons/06_cyber_knight_after_lora.png",
+      "base_latency_sec": 11.78,
+      "lora_latency_sec": 12.24,
+      "base_vram_mb": 2681.5,
+      "lora_vram_mb": 2681.5,
+      "base_metrics": {
+        "clip_text_score": 27.01,
+        "wayang_style_similarity": 68.1
+      },
+      "lora_metrics": {
+        "clip_text_score": 30.63,
+        "wayang_style_similarity": 82.97
+      }
+    }
+  ]
+}
