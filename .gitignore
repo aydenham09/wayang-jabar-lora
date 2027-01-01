@@ -1,0 +1,28 @@
+# Virtual environment & Python cache
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Raw dataset & model cache
+data/raw/
+.cache/
+*.ckpt
+*.mp4
+
+# Panduan kerja internal tim (tidak masuk repo publik)
+playbooks/
+_internal/
+
+# OS & editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# File sementara
+candidate_titles.json
+candidate_metadata.json
