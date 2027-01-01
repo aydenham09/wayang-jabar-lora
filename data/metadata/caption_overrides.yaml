@@ -1,0 +1,47 @@
+# Konfigurasi Exclude Manual & Override Caption (Peran 1 - Dataset & EDA)
+# ------------------------------------------------------------------------
+# 1. `exclude_ids`: daftar ID dari data/metadata/dataset_sources.yaml yang
+#    dikeluarkan secara manual dari data/processed/ dan metadata.jsonl setelah
+#    inspeksi visual (mis. agak buram, close-up tidak utuh, atau kostum kurang
+#    sesuai gaya klasik Wayang Golek Sunda).
+#
+# 2. `exclude_reasons`: catatan alasan eksklusi per ID untuk transparansi audit.
+#
+# 3. `caption_overrides`: override teks caption per ID (token pemicu
+#    `wynggolek_sunda` otomatis disisipkan di awal jika belum tercantum).
+
+exclude_ids:
+  - auckland_015
+  - auckland_018
+  - auckland_019
+  - auckland_022
+  - auckland_032
+  - auckland_034
+  - va_004
+
+exclude_reasons:
+  auckland_015: "Kostum kemeja modern berkancing dan peci (Pak Haji); kurang mewakili gaya klasik Wayang Golek Sunda."
+  auckland_018: "Ketajaman paling rendah di dataset (agak lunak/buram, Laplacian var=92.3) dan kostum rompi polos tanpa ornamen tradisional."
+  auckland_019: "Ketajaman rendah (Laplacian var=94.4) serta kostum kemeja safari hijau dan peci merah modern."
+  auckland_022: "Close-up kepala gajah (Ganesha) berbalut kain polos krem tanpa struktur tubuh/batik utuh dan ketajaman lebih rendah."
+  auckland_032: "Kostum kebaya motif bunga modern; kurang konsisten dengan estetika Wayang Golek Purwa Sunda."
+  auckland_034: "Close-up torso polos tanpa kace/batik utuh; kurang cocok untuk aset karakter game RPG bergaya Wayang Golek Sunda."
+  va_004: "Kostum kain kotak-kotak polos dan rambut berbulu kasar; jauh dari gaya ukiran klasik dan batik Wayang Golek Sunda."
+
+caption_overrides:
+  auckland_012: >-
+    wynggolek_sunda, traditional West Javanese Sundanese wooden rod puppet of a noble female character,
+    carved painted pink face in profile, ornate gold headdress and bodice, long pink cloth skirt,
+    hand manipulation rods, studio photography on clean light background
+  va_001: >-
+    wynggolek_sunda, traditional Javanese and West Javanese wooden rod puppet of a noble warrior,
+    carved painted red face with black mustache, gold and black crown, gold painted torso,
+    traditional checkered batik kain sarong, bamboo hand rods, studio photography on clean light background
+  va_002: >-
+    wynggolek_sunda, traditional Javanese and West Javanese wooden rod puppet of a refined female noble,
+    carved painted white face, dark velvet blouse and ornate red-orange batik kain sarong,
+    bamboo hand rods, studio photography on clean light background
+  va_003: >-
+    wynggolek_sunda, traditional Javanese and West Javanese wooden rod puppet of a refined male noble,
+    carved painted white face, ornate gold and red headdress, brown-gold traditional batik kain sarong,
+    bamboo hand rods, studio photography on clean light background
