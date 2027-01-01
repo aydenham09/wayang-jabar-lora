@@ -1,0 +1,693 @@
+{
+  "project": "wayang-jabar-lora",
+  "preset_key": "2d_stylized_rpg",
+  "preset_label": "2D Stylized RPG (scale=0.60)",
+  "lora_scale": 0.6,
+  "inference_telemetry": {
+    "single_pipeline_load_count": 1,
+    "avg_latency_sec": 5.71,
+    "max_peak_vram_mb": 2681.5,
+    "safe_for_rtx3060_6gb": true,
+    "batch_vram_summary": {
+      "device": "cuda",
+      "gpu_name": "NVIDIA GeForce RTX 3060 Laptop GPU",
+      "total_vram_mb": 6143.5,
+      "allocated_vram_mb": 2070.9,
+      "reserved_vram_mb": 3112.0,
+      "peak_vram_mb": 2681.5,
+      "safe_for_6gb": true,
+      "pipeline_load_count": 1
+    },
+    "switch_demo": {
+      "sample_character": "01_arjuna_archer",
+      "seed": 2021,
+      "pipeline_load_count": 1,
+      "load_time_sec": 2.84,
+      "before_base": {
+        "prompt": "wynggolek_sunda, single character, solo, centered full body game character asset of a heroic Sundanese prince warrior, traditional West Java Wayang Golek carved painted wooden puppet style, gilded makuta crown, ornate batik battle attire, stylized RPG character design, clean studio background",
+        "negative_prompt": "blurry, low quality, worst quality, deformed, mutated, extra limbs, extra fingers, multiple characters, two people, duplicate, split screen, collage, watermark, signature, text, cropped head, modern photograph, realistic human skin",
+        "seed": 2021,
+        "steps": 30,
+        "guidance_scale": 7.5,
+        "use_lora": false,
+        "lora_scale": 0.0,
+        "preset_key": "puppet_wayang",
+        "preset_label": "Puppet Wayang (scale=0.85)",
+        "latency_sec": 6.39,
+        "peak_vram_mb": 2681.5,
+        "allocated_vram_mb": 2070.9,
+        "width": 512,
+        "height": 512,
+        "pipeline_load_count": 1
+      },
+      "after_2d_stylized_rpg": {
+        "prompt": "wynggolek_sunda, 2D stylized RPG game character sprite illustration, crisp cel-shaded digital painting, clean bold lineart, single character, solo, full body standing pose from head to boots of a heroic Sundanese prince archer holding a golden bow, gilded makuta crown, ornate sogan batik battle attire, West Java Wayang Golek cultural motifs, plain flat solid off-white background",
+        "negative_prompt": "blurry, low quality, worst quality, deformed, mutated, extra limbs, extra fingers, multiple characters, two people, duplicate, split screen, collage, watermark, signature, text, cropped head, cropped feet, floating head, disembodied head, mask only, bust portrait, headshot, realistic photograph, wooden display stand, cluttered background, decorative border, picture frame, circular frame, circle background, medallion, round emblem",
+        "seed": 2021,
+        "steps": 30,
+        "guidance_scale": 7.5,
+        "use_lora": true,
+        "lora_scale": 0.6,
+        "preset_key": "2d_stylized_rpg",
+        "preset_label": "2D Stylized RPG (scale=0.60)",
+        "latency_sec": 5.64,
+        "peak_vram_mb": 2681.5,
+        "allocated_vram_mb": 2070.9,
+        "width": 512,
+        "height": 512,
+        "pipeline_load_count": 1
+      },
+      "after_puppet_wayang": {
+        "prompt": "wynggolek_sunda, single character, solo, centered full body game character asset of a heroic Sundanese prince warrior, traditional West Java Wayang Golek carved painted wooden puppet style, gilded makuta crown, ornate batik battle attire, stylized RPG character design, clean studio background",
+        "negative_prompt": "blurry, low quality, worst quality, deformed, mutated, extra limbs, extra fingers, multiple characters, two people, duplicate, split screen, collage, watermark, signature, text, cropped head, modern photograph, realistic human skin",
+        "seed": 2021,
+        "steps": 30,
+        "guidance_scale": 7.5,
+        "use_lora": true,
+        "lora_scale": 0.85,
+        "preset_key": "puppet_wayang",
+        "preset_label": "Puppet Wayang (scale=0.85)",
+        "latency_sec": 5.65,
+        "peak_vram_mb": 2681.5,
+        "allocated_vram_mb": 2070.9,
+        "width": 512,
+        "height": 512,
+        "pipeline_load_count": 1
+      },
+      "vram_summary": {
+        "device": "cuda",
+        "gpu_name": "NVIDIA GeForce RTX 3060 Laptop GPU",
+        "total_vram_mb": 6143.5,
+        "allocated_vram_mb": 2070.9,
+        "reserved_vram_mb": 3112.0,
+        "peak_vram_mb": 2681.5,
+        "safe_for_6gb": true,
+        "pipeline_load_count": 1
+      }
+    }
+  },
+  "asset_summary": {
+    "silhouette_pass_count": 6,
+    "silhouette_pass_rate_pct": 100.0,
+    "avg_readiness_score": 99.5,
+    "max_foot_deviation_px": 1,
+    "avg_foreground_coverage_pct": 30.82,
+    "avg_border_touch_ratio": 0.0
+  },
+  "clip_roster_metrics": {
+    "mode": "after_2d_rpg",
+    "preset_label": "2D Stylized RPG (scale=0.60)",
+    "evaluated_on": "rgba_sprite_neutral_bg",
+    "character_ids": [
+      "01_arjuna_archer",
+      "02_cepot_rogue",
+      "03_rahwana_boss",
+      "04_sinta_mage",
+      "05_hanoman_guardian",
+      "06_cyber_knight"
+    ],
+    "roster_style_consistency_mean": 75.24,
+    "roster_style_consistency_std": 10.22,
+    "roster_style_consistency_min": 54.69,
+    "roster_style_consistency_max": 90.15,
+    "roster_centroid_cohesion_mean": 89.09,
+    "avg_wayang_style_similarity": 68.78,
+    "avg_clip_text_score": 28.48,
+    "pairwise_matrix": [
+      [
+        100.0,
+        79.93,
+        79.32,
+        87.44,
+        90.15,
+        70.51
+      ],
+      [
+        79.93,
+        100.0,
+        69.13,
+        80.08,
+        77.47,
+        59.6
+      ],
+      [
+        79.32,
+        69.13,
+        100.0,
+        65.67,
+        76.45,
+        84.41
+      ],
+      [
+        87.44,
+        80.08,
+        65.67,
+        100.0,
+        87.37,
+        54.69
+      ],
+      [
+        90.15,
+        77.47,
+        76.45,
+        87.37,
+        100.0,
+        66.45
+      ],
+      [
+        70.51,
+        59.6,
+        84.41,
+        54.69,
+        66.45,
+        100.0
+      ]
+    ],
+    "per_character": [
+      {
+        "id": "01_arjuna_archer",
+        "name": "Pangeran Arjuna",
+        "wayang_style_similarity": 72.18,
+        "clip_text_score": 32.1,
+        "mean_peer_similarity": 81.47,
+        "centroid_similarity": 94.92
+      },
+      {
+        "id": "02_cepot_rogue",
+        "name": "Cepot",
+        "wayang_style_similarity": 65.93,
+        "clip_text_score": 25.66,
+        "mean_peer_similarity": 73.24,
+        "centroid_similarity": 87.22
+      },
+      {
+        "id": "03_rahwana_boss",
+        "name": "Rahwana",
+        "wayang_style_similarity": 66.97,
+        "clip_text_score": 30.56,
+        "mean_peer_similarity": 75.0,
+        "centroid_similarity": 88.86
+      },
+      {
+        "id": "04_sinta_mage",
+        "name": "Putri Sinta",
+        "wayang_style_similarity": 76.47,
+        "clip_text_score": 33.36,
+        "mean_peer_similarity": 75.05,
+        "centroid_similarity": 88.91
+      },
+      {
+        "id": "05_hanoman_guardian",
+        "name": "Hanoman",
+        "wayang_style_similarity": 75.72,
+        "clip_text_score": 24.68,
+        "mean_peer_similarity": 79.58,
+        "centroid_similarity": 93.14
+      },
+      {
+        "id": "06_cyber_knight",
+        "name": "Cyber Sunda",
+        "wayang_style_similarity": 55.43,
+        "clip_text_score": 24.49,
+        "mean_peer_similarity": 67.13,
+        "centroid_similarity": 81.5
+      }
+    ]
+  },
+  "comparison_vs_before": {
+    "roster_style_consistency_gain": -0.96,
+    "wayang_style_similarity_gain": -5.41,
+    "clip_text_score_gain": -0.68,
+    "readiness_score_gain": -0.17
+  },
+  "comparison_vs_puppet_085": {
+    "roster_style_consistency_delta": -5.45,
+    "wayang_style_similarity_delta": -14.47,
+    "clip_text_score_delta": -2.64
+  },
+  "zip_package": {
+    "pack_name": "wayang_golek_2d_rpg_scale060",
+    "zip_path": "outputs/game_assets/wayang_golek_2d_rpg_unity_godot.zip",
+    "size_kb": 1362.51,
+    "file_count": 20,
+    "integrity_ok": true
+  },
+  "per_character": [
+    {
+      "id": "01_arjuna_archer",
+      "name": "Pangeran Arjuna",
+      "role": "RPG Hero / Archer",
+      "seed": 2021,
+      "sprite_path": "game/assets/after_2d/sprites/01_arjuna_archer.png",
+      "portrait_path": "game/assets/after_2d/portraits/01_arjuna_archer_portrait_128.png",
+      "silhouette_metrics": {
+        "foreground_coverage_pct": 19.7,
+        "transparent_bg_pct": 79.14,
+        "bbox_fill_ratio": 0.3473,
+        "connected_components": 6,
+        "main_component_ratio": 0.9913,
+        "border_touch_ratio": 0.0,
+        "contour_distinctiveness": 11.579,
+        "foot_y": 495,
+        "foot_deviation_px": 0,
+        "checks": {
+          "has_transparency": true,
+          "coverage_ok": true,
+          "not_solid_block": true,
+          "coherent_body": true,
+          "clean_border": true,
+          "foot_aligned": true
+        },
+        "silhouette_pass": true,
+        "readiness_score": 99.87
+      },
+      "placement": {
+        "canvas_size": 512,
+        "foot_margin_px": 16,
+        "target_foot_y": 495,
+        "actual_foot_y": 495,
+        "foot_deviation_px": 0,
+        "bbox": [
+          113,
+          18,
+          424,
+          496
+        ],
+        "sprite_width": 311,
+        "sprite_height": 478,
+        "scale_factor": 1.2,
+        "height_occupancy_pct": 93.36,
+        "pivot_normalized": [
+          0.5,
+          0.03125
+        ]
+      },
+      "clip": {
+        "id": "01_arjuna_archer",
+        "name": "Pangeran Arjuna",
+        "wayang_style_similarity": 72.18,
+        "clip_text_score": 32.1,
+        "mean_peer_similarity": 81.47,
+        "centroid_similarity": 94.92
+      },
+      "generation": {
+        "id": "01_arjuna_archer",
+        "name": "Pangeran Arjuna",
+        "short_name": "Pangeran Archer\n(RPG Hero)",
+        "role": "RPG Hero / Archer",
+        "seed": 2021,
+        "prompt": "wynggolek_sunda, 2D stylized RPG game character sprite illustration, crisp cel-shaded digital painting, clean bold lineart, single character, solo, full body standing pose from head to boots of a heroic Sundanese prince archer holding a golden bow, gilded makuta crown, ornate sogan batik battle attire, West Java Wayang Golek cultural motifs, plain flat solid off-white background",
+        "eval_text": "a single traditional Sundanese Wayang Golek carved wooden puppet warrior hero wearing a golden crown and batik attire, RPG game character asset",
+        "preset_key": "2d_stylized_rpg",
+        "preset_label": "2D Stylized RPG (scale=0.60)",
+        "lora_scale": 0.6,
+        "raw_image_path": "game/assets/after_2d/raw/01_arjuna_archer_after_2d_raw.png",
+        "reused_cached": false,
+        "latency_sec": 5.74,
+        "peak_vram_mb": 2681.5,
+        "allocated_vram_mb": 2070.9,
+        "pipeline_load_count": 1
+      }
+    },
+    {
+      "id": "02_cepot_rogue",
+      "name": "Cepot",
+      "role": "Punakawan / Rogue",
+      "seed": 2032,
+      "sprite_path": "game/assets/after_2d/sprites/02_cepot_rogue.png",
+      "portrait_path": "game/assets/after_2d/portraits/02_cepot_rogue_portrait_128.png",
+      "silhouette_metrics": {
+        "foreground_coverage_pct": 46.27,
+        "transparent_bg_pct": 53.18,
+        "bbox_fill_ratio": 0.6029,
+        "connected_components": 1,
+        "main_component_ratio": 1.0,
+        "border_touch_ratio": 0.0,
+        "contour_distinctiveness": 6.283,
+        "foot_y": 495,
+        "foot_deviation_px": 0,
+        "checks": {
+          "has_transparency": true,
+          "coverage_ok": true,
+          "not_solid_block": true,
+          "coherent_body": true,
+          "clean_border": true,
+          "foot_aligned": true
+        },
+        "silhouette_pass": true,
+        "readiness_score": 100.0
+      },
+      "placement": {
+        "canvas_size": 512,
+        "foot_margin_px": 16,
+        "target_foot_y": 495,
+        "actual_foot_y": 495,
+        "foot_deviation_px": 0,
+        "bbox": [
+          45,
+          17,
+          465,
+          496
+        ],
+        "sprite_width": 420,
+        "sprite_height": 479,
+        "scale_factor": 1.0458,
+        "height_occupancy_pct": 93.55,
+        "pivot_normalized": [
+          0.5,
+          0.03125
+        ]
+      },
+      "clip": {
+        "id": "02_cepot_rogue",
+        "name": "Cepot",
+        "wayang_style_similarity": 65.93,
+        "clip_text_score": 25.66,
+        "mean_peer_similarity": 73.24,
+        "centroid_similarity": 87.22
+      },
+      "generation": {
+        "id": "02_cepot_rogue",
+        "name": "Cepot",
+        "short_name": "Cepot Rogue\n(Punakawan)",
+        "role": "Punakawan / Rogue",
+        "seed": 2032,
+        "prompt": "wynggolek_sunda, 2D stylized RPG game character sprite illustration, crisp cel-shaded digital painting, clean bold lineart, single character, solo, centered full body standing pose of a mischievous red-faced Sundanese Cepot comic rogue, black iket headband, expressive folk grin, colorful batik vest and sarong, West Java Wayang Golek cultural motifs, plain solid light studio background",
+        "eval_text": "a single mischievous red-faced Sundanese Wayang Golek carved wooden puppet rogue wearing a black headband and batik vest, stylized game character",
+        "preset_key": "2d_stylized_rpg",
+        "preset_label": "2D Stylized RPG (scale=0.60)",
+        "lora_scale": 0.6,
+        "raw_image_path": "game/assets/after_2d/raw/02_cepot_rogue_after_2d_raw.png",
+        "reused_cached": false,
+        "latency_sec": 5.68,
+        "peak_vram_mb": 2681.5,
+        "allocated_vram_mb": 2070.9,
+        "pipeline_load_count": 1
+      }
+    },
+    {
+      "id": "03_rahwana_boss",
+      "name": "Rahwana",
+      "role": "Demon King / Boss",
+      "seed": 2023,
+      "sprite_path": "game/assets/after_2d/sprites/03_rahwana_boss.png",
+      "portrait_path": "game/assets/after_2d/portraits/03_rahwana_boss_portrait_128.png",
+      "silhouette_metrics": {
+        "foreground_coverage_pct": 26.77,
+        "transparent_bg_pct": 72.2,
+        "bbox_fill_ratio": 0.579,
+        "connected_components": 4,
+        "main_component_ratio": 0.9999,
+        "border_touch_ratio": 0.0,
+        "contour_distinctiveness": 9.894,
+        "foot_y": 494,
+        "foot_deviation_px": 1,
+        "checks": {
+          "has_transparency": true,
+          "coverage_ok": true,
+          "not_solid_block": true,
+          "coherent_body": true,
+          "clean_border": true,
+          "foot_aligned": true
+        },
+        "silhouette_pass": true,
+        "readiness_score": 99.06
+      },
+      "placement": {
+        "canvas_size": 512,
+        "foot_margin_px": 16,
+        "target_foot_y": 495,
+        "actual_foot_y": 494,
+        "foot_deviation_px": 1,
+        "bbox": [
+          129,
+          16,
+          382,
+          495
+        ],
+        "sprite_width": 253,
+        "sprite_height": 479,
+        "scale_factor": 0.9856,
+        "height_occupancy_pct": 93.55,
+        "pivot_normalized": [
+          0.5,
+          0.03125
+        ]
+      },
+      "clip": {
+        "id": "03_rahwana_boss",
+        "name": "Rahwana",
+        "wayang_style_similarity": 66.97,
+        "clip_text_score": 30.56,
+        "mean_peer_similarity": 75.0,
+        "centroid_similarity": 88.86
+      },
+      "generation": {
+        "id": "03_rahwana_boss",
+        "name": "Rahwana",
+        "short_name": "Rahwana Boss\n(Demon King)",
+        "role": "Demon King / Boss",
+        "seed": 2023,
+        "prompt": "wynggolek_sunda, 2D stylized RPG game character sprite illustration, crisp cel-shaded digital painting, clean bold lineart, single character, solo, full body standing warrior from head to boots showing armored torso arms legs and boots of a fierce red-faced demon king boss with fangs, towering ornate gilded Sundanese crown, royal red and gold batik armor cape and weapon, West Java Wayang Golek cultural motifs, plain flat solid light background",
+        "eval_text": "a fierce red-faced demon king Wayang Golek wooden puppet boss wearing a towering golden crown and royal batik armor, RPG character",
+        "preset_key": "2d_stylized_rpg",
+        "preset_label": "2D Stylized RPG (scale=0.60)",
+        "lora_scale": 0.6,
+        "raw_image_path": "game/assets/after_2d/raw/03_rahwana_boss_after_2d_raw.png",
+        "reused_cached": false,
+        "latency_sec": 5.69,
+        "peak_vram_mb": 2681.5,
+        "allocated_vram_mb": 2070.9,
+        "pipeline_load_count": 1
+      }
+    },
+    {
+      "id": "04_sinta_mage",
+      "name": "Putri Sinta",
+      "role": "Mystic Mage",
+      "seed": 2024,
+      "sprite_path": "game/assets/after_2d/sprites/04_sinta_mage.png",
+      "portrait_path": "game/assets/after_2d/portraits/04_sinta_mage_portrait_128.png",
+      "silhouette_metrics": {
+        "foreground_coverage_pct": 30.46,
+        "transparent_bg_pct": 68.6,
+        "bbox_fill_ratio": 0.4137,
+        "connected_components": 2,
+        "main_component_ratio": 1.0,
+        "border_touch_ratio": 0.0,
+        "contour_distinctiveness": 8.904,
+        "foot_y": 495,
+        "foot_deviation_px": 0,
+        "checks": {
+          "has_transparency": true,
+          "coverage_ok": true,
+          "not_solid_block": true,
+          "coherent_body": true,
+          "clean_border": true,
+          "foot_aligned": true
+        },
+        "silhouette_pass": true,
+        "readiness_score": 100.0
+      },
+      "placement": {
+        "canvas_size": 512,
+        "foot_margin_px": 16,
+        "target_foot_y": 495,
+        "actual_foot_y": 495,
+        "foot_deviation_px": 0,
+        "bbox": [
+          54,
+          16,
+          458,
+          496
+        ],
+        "sprite_width": 404,
+        "sprite_height": 480,
+        "scale_factor": 0.9776,
+        "height_occupancy_pct": 93.75,
+        "pivot_normalized": [
+          0.5,
+          0.03125
+        ]
+      },
+      "clip": {
+        "id": "04_sinta_mage",
+        "name": "Putri Sinta",
+        "wayang_style_similarity": 76.47,
+        "clip_text_score": 33.36,
+        "mean_peer_similarity": 75.05,
+        "centroid_similarity": 88.91
+      },
+      "generation": {
+        "id": "04_sinta_mage",
+        "name": "Putri Sinta",
+        "short_name": "Putri Sinta\n(Mystic Mage)",
+        "role": "Mystic Mage",
+        "seed": 2024,
+        "prompt": "wynggolek_sunda, 2D stylized RPG game character sprite illustration, crisp cel-shaded digital painting, clean bold lineart, single character, solo, centered full body standing pose of a noble Sundanese princess mage, serene white stylized face, intricate gold siger headdress, dark embroidered kebaya and batik skirt, West Java Wayang Golek cultural motifs, plain solid light studio background",
+        "eval_text": "a single noble Sundanese Wayang Golek wooden puppet princess wearing a golden siger headdress, embroidered kebaya, and batik skirt",
+        "preset_key": "2d_stylized_rpg",
+        "preset_label": "2D Stylized RPG (scale=0.60)",
+        "lora_scale": 0.6,
+        "raw_image_path": "game/assets/after_2d/raw/04_sinta_mage_after_2d_raw.png",
+        "reused_cached": false,
+        "latency_sec": 5.7,
+        "peak_vram_mb": 2681.5,
+        "allocated_vram_mb": 2070.9,
+        "pipeline_load_count": 1
+      }
+    },
+    {
+      "id": "05_hanoman_guardian",
+      "name": "Hanoman",
+      "role": "Beast Guardian",
+      "seed": 2025,
+      "sprite_path": "game/assets/after_2d/sprites/05_hanoman_guardian.png",
+      "portrait_path": "game/assets/after_2d/portraits/05_hanoman_guardian_portrait_128.png",
+      "silhouette_metrics": {
+        "foreground_coverage_pct": 26.7,
+        "transparent_bg_pct": 72.22,
+        "bbox_fill_ratio": 0.4147,
+        "connected_components": 10,
+        "main_component_ratio": 0.9971,
+        "border_touch_ratio": 0.0,
+        "contour_distinctiveness": 10.176,
+        "foot_y": 494,
+        "foot_deviation_px": 1,
+        "checks": {
+          "has_transparency": true,
+          "coverage_ok": true,
+          "not_solid_block": true,
+          "coherent_body": true,
+          "clean_border": true,
+          "foot_aligned": true
+        },
+        "silhouette_pass": true,
+        "readiness_score": 99.02
+      },
+      "placement": {
+        "canvas_size": 512,
+        "foot_margin_px": 16,
+        "target_foot_y": 495,
+        "actual_foot_y": 494,
+        "foot_deviation_px": 1,
+        "bbox": [
+          79,
+          17,
+          432,
+          495
+        ],
+        "sprite_width": 353,
+        "sprite_height": 478,
+        "scale_factor": 0.9776,
+        "height_occupancy_pct": 93.36,
+        "pivot_normalized": [
+          0.5,
+          0.03125
+        ]
+      },
+      "clip": {
+        "id": "05_hanoman_guardian",
+        "name": "Hanoman",
+        "wayang_style_similarity": 75.72,
+        "clip_text_score": 24.68,
+        "mean_peer_similarity": 79.58,
+        "centroid_similarity": 93.14
+      },
+      "generation": {
+        "id": "05_hanoman_guardian",
+        "name": "Hanoman",
+        "short_name": "Hanoman\n(Beast Guardian)",
+        "role": "Beast Guardian",
+        "seed": 2025,
+        "prompt": "wynggolek_sunda, 2D stylized RPG game character sprite illustration, crisp cel-shaded digital painting, clean bold lineart, single character, solo, centered full body standing pose of a heroic white ape guardian warrior, ornate gilded headband and gold bracers, traditional Sundanese batik warrior sarong, West Java Wayang Golek cultural motifs, plain solid light studio background",
+        "eval_text": "a single white ape guardian Wayang Golek carved wooden puppet warrior wearing gold ornaments and batik cloth, RPG character",
+        "preset_key": "2d_stylized_rpg",
+        "preset_label": "2D Stylized RPG (scale=0.60)",
+        "lora_scale": 0.6,
+        "raw_image_path": "game/assets/after_2d/raw/05_hanoman_guardian_after_2d_raw.png",
+        "reused_cached": false,
+        "latency_sec": 5.71,
+        "peak_vram_mb": 2681.5,
+        "allocated_vram_mb": 2070.9,
+        "pipeline_load_count": 1
+      }
+    },
+    {
+      "id": "06_cyber_knight",
+      "name": "Cyber Sunda",
+      "role": "OOD Cyber Knight",
+      "seed": 2026,
+      "sprite_path": "game/assets/after_2d/sprites/06_cyber_knight.png",
+      "portrait_path": "game/assets/after_2d/portraits/06_cyber_knight_portrait_128.png",
+      "silhouette_metrics": {
+        "foreground_coverage_pct": 35.03,
+        "transparent_bg_pct": 64.23,
+        "bbox_fill_ratio": 0.4889,
+        "connected_components": 1,
+        "main_component_ratio": 1.0,
+        "border_touch_ratio": 0.0,
+        "contour_distinctiveness": 10.787,
+        "foot_y": 494,
+        "foot_deviation_px": 1,
+        "checks": {
+          "has_transparency": true,
+          "coverage_ok": true,
+          "not_solid_block": true,
+          "coherent_body": true,
+          "clean_border": true,
+          "foot_aligned": true
+        },
+        "silhouette_pass": true,
+        "readiness_score": 99.06
+      },
+      "placement": {
+        "canvas_size": 512,
+        "foot_margin_px": 16,
+        "target_foot_y": 495,
+        "actual_foot_y": 494,
+        "foot_deviation_px": 1,
+        "bbox": [
+          60,
+          17,
+          453,
+          495
+        ],
+        "sprite_width": 393,
+        "sprite_height": 478,
+        "scale_factor": 0.9959,
+        "height_occupancy_pct": 93.36,
+        "pivot_normalized": [
+          0.5,
+          0.03125
+        ]
+      },
+      "clip": {
+        "id": "06_cyber_knight",
+        "name": "Cyber Sunda",
+        "wayang_style_similarity": 55.43,
+        "clip_text_score": 24.49,
+        "mean_peer_similarity": 67.13,
+        "centroid_similarity": 81.5
+      },
+      "generation": {
+        "id": "06_cyber_knight",
+        "name": "Cyber Sunda",
+        "short_name": "Cyber Sunda\n(OOD Hero)",
+        "role": "OOD Cyber Knight",
+        "seed": 2026,
+        "prompt": "wynggolek_sunda, 2D stylized RPG game character sprite illustration, crisp cel-shaded digital painting, clean bold lineart, single character, solo, full body standing pose from head to boots showing armored legs and feet of a futuristic armored sci-fi knight with glowing cyan energy trim, gilded Sundanese makuta crown, stylized dark batik armor cape, West Java Wayang Golek cultural motifs, plain flat solid light background",
+        "eval_text": "a stylized futuristic armored knight in traditional Sundanese Wayang Golek carved wooden puppet style with a golden crown and batik armor",
+        "preset_key": "2d_stylized_rpg",
+        "preset_label": "2D Stylized RPG (scale=0.60)",
+        "lora_scale": 0.6,
+        "raw_image_path": "game/assets/after_2d/raw/06_cyber_knight_after_2d_raw.png",
+        "reused_cached": false,
+        "latency_sec": 5.71,
+        "peak_vram_mb": 2681.5,
+        "allocated_vram_mb": 2070.9,
+        "pipeline_load_count": 1
+      }
+    }
+  ]
+}
