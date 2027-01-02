@@ -49,3 +49,10 @@ Gunakan `python prompts/record_prompt.py` setiap selesai satu sesi prompt atau p
 - Prompt: "Buatkan game RPG 2D HTML5 Canvas Wayang Parahyangan: Duel Alengka di game/ dengan 5 hero + upload PNG kustom Streamlit, switch live 3 mode saat battle, 2 ronde lawan Final Boss Prabu Rahwana, 4 skill, timing bar Critical Hit & Perfect Parry, SFX pentatonis Web Audio API + mute, dan server lokal scripts/play_game.py di port 8090"
 - Tujuan: Membuktikan aset sprite RGBA 512px dan HUD 128px hasil LoRA benar-benar bisa langsung dimainkan di browser dengan perbandingan visual live antar 3 mode
 - Hasil: Game RPG 2D HTML5 Canvas + server ThreadingHTTPServer port 8090 terverifikasi (node --check & py_compile bersih, seluruh 39 route HTML/CSS/JS dan 36 aset sprite/HUD merespons HTTP 200)
+
+### PRM-006 — docs/, README.md, tests/test_pipeline.py, scripts/build_laporan_word.py (Implementasi)
+- Waktu: `2027-01-02 21:26 WIB`
+- Peran: Peran 4 - Dokumentasi, Log Prompt & QA (Bareng) (Kelompok 6 (Irham, Ghaisani, Andhika))
+- Prompt: "Susun laporan akhir Word (.docx) bergaya akademik hitam Times New Roman dengan logo Telkom University dan screenshot live lalu ekspor ke PDF, bangun slide presentasi 12 halaman dengan PptxGenJS tanpa AI slop, lengkapi unit test pytest, dan perbarui README utama"
+- Tujuan: Menyelesaikan seluruh deliverable dokumentasi, presentasi, dan pengujian akhir untuk Tugas Besar Proyek 2
+- Hasil: Laporan Word & PDF 22 halaman (metadata bersih), PPTX 12 slide (chart native PowerPoint, 100% lulus visual QA), 9/9 pytest lulus, dan README diperbarui
