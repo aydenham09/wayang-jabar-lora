@@ -1,11 +1,11 @@
 # Log Prompt (`prompts/`)
 
-Folder ini dipakai untuk mencatat prompt dan proses debugging selama pengerjaan proyek.
+Folder ini dipakai untuk mencatat prompt dan perbaikan error selama pengerjaan proyek.
 
 ## Isi
-- `LOG_INTERAKSI_LLM.md` — catatan kronologis yang bisa dibaca langsung.
-- `prompt_log.jsonl` — catatan format JSONL untuk pengecekan otomatis di `pytest`.
-- `record_prompt.py` — skrip CLI untuk menambah entri ke kedua file di atas sekaligus.
+- `LOG_INTERAKSI_LLM.md`: catatan kronologis yang bisa dibaca langsung.
+- `prompt_log.jsonl`: catatan format JSONL untuk pengecekan otomatis di `pytest`.
+- `record_prompt.py`: skrip CLI untuk menambah entri ke kedua file di atas sekaligus.
 
 ## Penggunaan
 
