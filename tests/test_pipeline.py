@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import json
 import sys
+import xml.etree.ElementTree as ET
 import zipfile
 from pathlib import Path
 
@@ -12,7 +13,6 @@ import pytest
 import torch
 import yaml
 from diffusers import DDPMScheduler
-from docx import Document
 from PIL import Image
 
 PROJECT_ROOT = Path(__file__).resolve().parent.parent
@@ -196,7 +196,7 @@ def test_prompt_log_and_recorder_roundtrip(tmp_path: Path) -> None:
 
 
 def test_final_report_docx_pdf_and_pptx_deliverables() -> None:
-    """Verifikasi laporan Word (metadata bersih), PDF, dan slide PPTX tersedia dan valid."""
+    """Verifikasi dokumen laporan Word, PDF, dan slide presentasi PPTX tersedia dan valid."""
     docx_p = PROJECT_ROOT / "docs/Laporan_Tugas_Besar_Kelompok6_Wayang_Golek_LoRA.docx"
     pdf_p = PROJECT_ROOT / "docs/Laporan_Tugas_Besar_Kelompok6_Wayang_Golek_LoRA.pdf"
     pptx_p = PROJECT_ROOT / "docs/Kelompok6_Final_Project_Wayang_Golek_LoRA.pptx"
@@ -204,6 +204,18 @@ def test_final_report_docx_pdf_and_pptx_deliverables() -> None:
     for p in (docx_p, pdf_p, pptx_p):
         assert p.exists() and p.stat().st_size > 500_000
 
-    doc = Document(str(docx_p))
-    assert doc.core_properties.author != "python-docx"
-    assert "python-docx" not in (doc.core_properties.comments or "")
+    assert pdf_p.read_bytes()[:5] == b"%PDF-"
+
+    with zipfile.ZipFile(docx_p, "r") as zf:
+        assert zf.testzip() is None
+        assert "word/document.xml" in zf.namelist()
+        core_xml = ET.fromstring(zf.read("docProps/core.xml"))
+        core_text = " ".join(t.strip() for t in core_xml.itertext() if t.strip())
+        assert "Kelompok 6" in core_text
+        assert "Irham Muhammad Hamzah" in core_text
+
+    with zipfile.ZipFile(pptx_p, "r") as zf:
+        assert zf.testzip() is None
+        assert "ppt/presentation.xml" in zf.namelist()
+        slides = [n for n in zf.namelist() if n.startswith("ppt/slides/slide") and n.endswith(".xml")]
+        assert len(slides) == 12

@@ -46,8 +46,7 @@ wayang-jabar-lora/
 ├── outputs/                            # Bobot LoRA 12,20 MB, log CSV/JSON, grafik, mockup, paket ZIP
 ├── prompts/                            # Catatan log prompt LLM dan CLI pencatat prompt
 ├── scripts/
-│   ├── play_game.py                    # Server lokal game RPG di port 8090
-│   └── build_laporan_word.py           # Skrip pembuat laporan Word (.docx)
+│   └── play_game.py                    # Server lokal game RPG di port 8090
 ├── src/                                # dataset_prep.py, lora_trainer.py, evaluator.py, inference.py, game_asset.py
 ├── tests/test_pipeline.py              # Suite uji otomatis pytest
 └── requirements.txt

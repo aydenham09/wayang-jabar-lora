@@ -82,11 +82,17 @@ def append_prompt_entry(
     with jsonl_path.open("a", encoding="utf-8") as f:
         f.write(json.dumps(entry, ensure_ascii=False) + "\n")
 
+    role_display = (
+        entry["role_label"]
+        if entry["member"] and entry["member"] in entry["role_label"]
+        else f"{entry['role_label']} ({entry['member']})"
+    )
+
     md_block = [
         "",
-        f"### {entry['id']} — {entry['module']} ({STAGE_LABELS[stage]})",
+        f"### {entry['id']} - {entry['module']} ({STAGE_LABELS[stage]})",
         f"- Waktu: `{entry['timestamp']}`",
-        f"- Peran: {entry['role_label']} ({entry['member']})",
+        f"- Peran: {role_display}",
         f"- Prompt: \"{entry['prompt']}\"",
         f"- Tujuan: {entry['reason']}",
     ]
@@ -96,7 +102,7 @@ def append_prompt_entry(
     md_block.append("")
 
     if not md_path.exists():
-        md_path.write_text("# Log Interaksi LLM — Kelompok 6\n", encoding="utf-8")
+        md_path.write_text("# Log Interaksi LLM - Kelompok 6\n", encoding="utf-8")
     with md_path.open("a", encoding="utf-8") as f:
         f.write("\n".join(md_block))
 
